@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Unit Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+   <div class="heading-wrapper">
+  <div class="line"></div>
+  <h1>YAY! It's BOGO</h1>
+  <div class="line"></div>
+</div>
+
+    <!-- 1 Unit -->
+    <div class="expandable-box active" data-price="10">
+      <div class="box-header">
+        <div class="left-section">
+          <input type="radio" name="unit" checked>
+          <div class="info">
+            <div class="top-row">
+              <h2>1 Unit</h2>
+              <span class="discount">10% OFF</span>
+            </div>
+            <span class="label">Standard Price</span>
+          </div>
+        </div>
+        <div class="right-section">
+          <span class="current">$10.00 USD</span>
+          <span class="old">$24.00 USD</span>
+        </div>
+      </div>
+
+      <div class="box-content">
+        <div class="options">
+          <div class="heading-row">
+            <h4>Size</h4>
+            <h4>Color</h4>
+          </div>
+          <div class="option-row">
+            <span>#1</span>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Blue</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 Units (Most Popular) -->
+    <div class="expandable-box popular-box" data-price="18">
+      <div class="most-popular-tag">Most Popular</div>
+      <div class="box-header">
+        <div class="left-section">
+          <input type="radio" name="unit">
+          <div class="info">
+            <div class="top-row">
+              <h2>2 Units</h2>
+              <span class="discount popular">20% OFF</span>
+            </div>
+            <span class="label">Standard Price</span>
+          </div>
+        </div>
+        <div class="right-section">
+          <span class="current">$18.00 USD</span>
+          <span class="old">$48.00 USD</span>
+        </div>
+      </div>
+
+      <div class="box-content">
+        <div class="options">
+          <div class="heading-row">
+            <h4>Size</h4>
+            <h4>Color</h4>
+          </div>
+          <div class="option-row">
+            <span>#1</span>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Blue</option>
+            </select>
+          </div>
+          <div class="option-row">
+            <span>#2</span>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Blue</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Units -->
+    <div class="expandable-box" data-price="24">
+      <div class="box-header">
+        <div class="left-section">
+          <input type="radio" name="unit">
+          <div class="info">
+            <div class="top-row">
+              <h2>3 Units</h2>
+              <span class="discount">30% OFF</span>
+            </div>
+            <span class="label">Standard Price</span>
+          </div>
+        </div>
+        <div class="right-section">
+          <span class="current">$24.00 USD</span>
+          <span class="old">$72.00 USD</span>
+        </div>
+      </div>
+
+      <div class="box-content">
+        <div class="options">
+          <div class="heading-row">
+            <h4>Size</h4>
+            <h4>Color</h4>
+          </div>
+          <div class="option-row">
+            <span>#1</span>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Blue</option>
+            </select>
+          </div>
+          <div class="option-row">
+            <span>#2</span>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Blue</option>
+            </select>
+          </div>
+          <div class="option-row">
+            <span>#3</span>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Blue</option>
+            </select>
+          </div>
+
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+   <footer class="footer">
+  <div class="footer-top">
+    <div class="footer-left">🚚 Free Delivery</div>
+    <div class="footer-right">Total: <span id="total-price">$10.00 USD</span></div>
+  </div>
+  <button class="add-to-cart">+ Add to Cart</button>
+</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
